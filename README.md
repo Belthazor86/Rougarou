@@ -1,6 +1,8 @@
 # **Rougarou: Windows Apps on SteamOS**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows tandalone tools seamlessly without requiring installation.
+Origin: The Rougarou is a legendary creature in Cajun and Creole diaspora and a trickster in oral traditions in Métis and Francophone communities linked to traditional concepts of the werewolf **[more](https://en.wikipedia.org/wiki/Rougarou)**
+
+Description: Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows tandalone tools seamlessly without requiring installation.
 
 ---
 
