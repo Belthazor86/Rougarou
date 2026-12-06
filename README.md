@@ -37,11 +37,13 @@ graph TD
 **Project Guidelines**
 
 
-> 🚀 **Continuous improvement :** An ongoing effort to enhance Rougarou.
+> 🚀 **Continuous improvement:** An ongoing effort to enhance Rougarou.
 > 
 > 📝 **Usage:** Rougarou is for personal use only.
 >
-> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions
+> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions.
+>
+> 🛡️ **Security:** Rougarou is scanned with VirusTotal.
 
 
 <p align="center">
