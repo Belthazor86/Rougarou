@@ -1,6 +1,6 @@
-# **Rougarou: Archive & Launch Portable Apps**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
+# **Rougarou: Windoes Apps on SteamOS**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Rougarou is a lightweight, portable application launcher designed to organize, archive, and run standalone tools seamlessly without requiring installation.
+Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows tandalone tools seamlessly without requiring installation.
 
 ---
 
@@ -15,19 +15,19 @@ Rougarou is a lightweight, portable application launcher designed to organize, a
 
 1. Add your portable applications into their respective folders inside the directory.
 2. Ensure all portable software packages are compressed in `.zip` format.
-3. Select your desired application from the drop-down menu to launch it.
+3. Select your desired category and navigate through it.
+4. Select the desired application and assign it
+5. Application inn the Xtras folder don't need to be compressed 
 
 ---
 
 ```mermaid
 graph TD
-    Rougarou["Rougarou/"] --> folder1["softwares/"]
+    Rougarou["Rougarou/"] --> softwares["softwares/"]
+    Rougarou --> Installations["Instllations/"]
+    Rougarou --> Xtras["Xtras/"]
 
-    folder1 --> file1["Audio/"]
-    folder1 --> file2["Gaming/"]
-    folder1 --> file3["Readers/"]
-    folder1 --> file4["Utilities/"]
-    folder1 --> file5["Videos/"]
+
 
 ```
 
