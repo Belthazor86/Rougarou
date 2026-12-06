@@ -1,4 +1,4 @@
-# **Rougarou: Windoes Apps on SteamOS**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
+# **Rougarou: Windows Apps on SteamOS**  [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
 Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows tandalone tools seamlessly without requiring installation.
 
