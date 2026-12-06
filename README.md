@@ -13,21 +13,19 @@ Rougarou is a lightweight, portable application launcher designed to organize, a
 
 **Instructions**
 
-1. Add your portable applications into their respective folders inside the directory.
-2. Ensure all portable software packages are compressed in `.zip` format.
-3. Select your desired category and navigate through it.
-4. Select the desired application and assign it
+1. Create category folders in softwares, installations and xtras e.g. Audio, Video
+2. Add your applications into their respective categories.
+3. Ensure all applications in softwares and installations are compressed in `.zip` format.
+4. Select your desired category and navigate through it and select the desired application and assign it 
 5. Application inn the Xtras folder don't need to be compressed 
 
 ---
 
 ```mermaid
 graph TD
-    Rougarou["Rougarou/"] --> softwares["softwares/"]
-    Rougarou --> Installations["Instllations/"]
+    Rougarou["Rougarou/"] --> Softwares["Softwares/"]
+    Rougarou --> Installations["Installations/"]
     Rougarou --> Xtras["Xtras/"]
-
-
 
 ```
 
