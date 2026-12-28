@@ -2,7 +2,7 @@
 
 Origin: The Rougarou is a werewolf-like shapeshifter from Cajun and Creole folklore in South Louisiana, rooted in the French loup-garou tradition **[more](https://en.wikipedia.org/wiki/Rougarou)**
 
-Description: Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows tandalone tools seamlessly without requiring installation.
+Description: Rougarou is a lightweight, portable application launcher designed to organize, archive, and run Windows standalone applications and tools .
 
 ---
 
